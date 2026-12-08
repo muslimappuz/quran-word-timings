@@ -1,0 +1,1 @@
+Ham sonuclar (otomatik).
