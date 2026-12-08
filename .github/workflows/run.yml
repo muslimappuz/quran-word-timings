@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: m
-        run: python3 -c "import json;b=json.load(open('batch.json'));R=['1-2','3','4','5-6','7-9','10-16','17-25','26-39','40-60','61-114'];print('m='+json.dumps({'include':[{'id':x['id'],'s':x['server'],'r':r} for x in b for r in R]}))" >> $GITHUB_OUTPUT
+        run: python3 -c "import json;b=json.load(open('batch.json'));R=['1-2','3','4','5-6','7-9','10-16','17-25','26-39','40-60','61-114'];print('m='+json.dumps({'include':[{'id':x['id'],'s':x.get('servers',x['server']),'r':r} for x in b for r in R]}))" >> $GITHUB_OUTPUT
   al:
     needs: setup
     runs-on: ubuntu-latest
