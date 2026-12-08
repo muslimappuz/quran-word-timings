@@ -1,6 +1,6 @@
 # Word timings for Quran recitations (EveryAyah per-ayah files or full-surah files), app timings format.
 # Also detects breath repeats (reciter restarts a few words back): those words get a second segment.
-# usage: python3 ayah.py <everyayah_folder> <surahs: 1-3,5> <out.json>   (FULL=<base_url/> for full-surah files)
+# usage: python3 ayah.py <everyayah_folder|id> <surahs: 1-3,5> <out.json>   (FULL=<base_url/> for full-surah files, QTEXT=<quran json>)
 import unicodedata,json,os,sys,subprocess,time,torch,math
 import torchaudio.functional as TAF
 from ctc_forced_aligner import load_audio,load_alignment_model,generate_emissions,preprocess_text,get_alignments,get_spans,postprocess_results
@@ -13,7 +13,7 @@ VOC={k.lower():v for k,v in tok.get_vocab().items()};BLANK=VOC.get("<blank>",tok
 LAM=float(os.environ.get('LAM','8'));MINSIL=float(os.environ.get('MINSIL','0.25'));DB=float(os.environ.get('DB','30'))
 out={};os.makedirs('w',exist_ok=True);NREP=[];NSIL=[]
 # FULL=<taban_url/>: ayet dosyasi yerine tam sure dosyasi (NNN.mp3); ayet sinirlari da cikarilir -> out['~s']
-FULL=os.environ.get('FULL','');BSM=[x for x in Q[0][0].split(' ') if not MK(x)]
+FULL=os.environ.get('FULL','');TRIM=float(os.environ['TRIM']) if os.environ.get('TRIM') else None;BSM=[x for x in Q[0][0].split(' ') if not MK(x)]
 def dur(f):return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip())
 def ids(toks):return [VOC[c] for c in " ".join(toks).split(" ") if c in VOC]
 def score(em,toks):
@@ -26,6 +26,21 @@ def score(em,toks):
 def words_in(em,toks,wds,stride,off):
   seg,sc,blank=get_alignments(em,toks,tok);sp=get_spans(toks,seg,blank)
   return [(round((w['start'])*1000+off),round((w['end'])*1000+off)) for w in postprocess_results(wds,sp,stride,sc)]
+
+def windowed(em,stride,TW,TX,maxw=400):
+  # uzun ses: kelimeleri gruplara bol, her grubu onceki grubun bittigi yerden baslayan pencerede hizala
+  fs=stride/1000.0;NF=em.shape[0];nch=[max(1,len(t.replace(' ',''))) for t in TW];tot=sum(nch);rate=NF/tot
+  out=[];i=0;f0=0
+  while i<len(TW):
+    j=min(len(TW),i+maxw);need=sum(nch[i:j])*rate
+    f1=NF if j==len(TW) else min(NF,int(f0+need*1.6+60/fs))
+    toks=['<star>']+TW[i:j]+(['<star>'] if j<len(TW) else []);txt=['<star>']+TX[i:j]+(['<star>'] if j<len(TW) else [])
+    seg,sc,blank=get_alignments(em[f0:f1],toks,tok);sp=get_spans(toks,seg,blank)
+    ws=[w for w in postprocess_results(txt,sp,stride,sc) if w['text']!='<star>']
+    for w in ws:w['start']+=f0*fs;w['end']+=f0*fs
+    out+=ws;f0=max(f0,int(ws[-1]['end']/fs)-int(2/fs));i=j
+  return out
+
 def proc(s):
   t0=time.time();n=len(Q[s-1]);files=[]
   if FULL:
@@ -39,7 +54,7 @@ def proc(s):
   for a in (range(1,n+1) if not FULL else []):
     f='w/%03d%03d.mp3'%(s,a)
     for k in range(3):
-      if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','60','--retry','2','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)]).returncode==0 and os.path.getsize(f)>500:break
+      if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','60','--retry','2','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a+AOFF)]).returncode==0 and os.path.getsize(f)>500:break
       time.sleep(10*(k+1))
     files.append(f)
   if not FULL:
@@ -61,7 +76,10 @@ def proc(s):
     ws=[w for w in Q[s-1][a].split(' ') if not MK(w)];words+=ws;vi+=[(a,j) for j in range(len(ws))]
   ts,txs=preprocess_text(' '.join(words),romanize=True,language="ara",star_frequency="edges")
   TW=[x for x in ts if x!='<star>'];TX=[x for x in txs if x!='<star>']
-  seg,sc,blank=get_alignments(em,ts,tok);sp=get_spans(ts,seg,blank);wt=[w for w in postprocess_results(txs,sp,stride,sc) if w['text']!='<star>']
+  try:
+    seg,sc,blank=get_alignments(em,ts,tok);sp=get_spans(ts,seg,blank);wt=[w for w in postprocess_results(txs,sp,stride,sc) if w['text']!='<star>']
+  except Exception as ex:
+    print('PARCALI',s,repr(ex)[:80],flush=True);wt=windowed(em,stride,TW,TX)
   if len(wt)!=len(words) or len(TW)!=len(words):print('UYUSMAZLIK',s,len(wt),len(TW),len(words),flush=True);return
   RATE=sorted((w['end']-w['start'])/max(1,len(TW[i].split(' '))) for i,w in enumerate(wt))[len(wt)//2];LONG=[0]
   k0=len([1 for v in vi if v[0]<0])
@@ -143,6 +161,14 @@ def proc(s):
           if not rep:segs=None
     if segs is None:segs=[(q,round((wt[g]['start']-offs[a])*1000),round((wt[g]['end']-offs[a])*1000)) for q,g in enumerate(G)]
     L=round((offs[a+1]-offs[a])*1000);o=[]
+    # kelime basini sesin gercekten basladigi ana kaydir (sessizlik kelimeye dahil edilmesin)
+    if TRIM is not None and f1-f0>5:
+      ra=rms[f0:f1];thr=float(torch.quantile(ra,0.95))-TRIM;sm=ra.tolist();ns=[]
+      for q,st,en in segs:
+        fa=int(st/stride);fb=max(fa+1,int(en/stride)-2)
+        while fa<fb and fa<len(sm) and sm[fa]<thr:fa+=1
+        ns.append((q,max(st,min(int(fa*stride),en-20)),en))
+      segs=ns
     for q,st,en in sorted(segs,key=lambda z:z[1]):
       st=max(0,min(st,L-1));en=min(L,max(st+1,en));o+=[q,q+1,st,en]
     out['%d:%d'%(s,a+1)]=o
@@ -150,6 +176,19 @@ def proc(s):
   for f in os.listdir('w'):os.remove('w/'+f)
   json.dump(out,open(OUT,'w'),separators=(',',':'))
   print('sure',s,'ayet',n,'kelime',len(words),'sn',round(time.time()-t0),'uzun_kelime',LONG[0],'tekrarli_ayet',sum(1 for z in NREP if z[0].startswith('%d:'%s)),flush=True)
+AOFF=0
+# SUB="24:1-30,31-64": cok uzun sureyi ayet gruplari halinde isle (bellek siniri)
+SUB=os.environ.get('SUB','')
+if SUB:
+  ss,rg=SUB.split(':');ss=int(ss);SUR=[];full=Q[ss-1];SAVED={}
+  for part in rg.split(','):
+    a0,a1=map(int,part.split('-'));AOFF=a0-1;Q[ss-1]=full[a0-1:a1]
+    try:proc(ss)
+    except Exception as ex:print("HATA",ss,part,repr(ex)[:200],flush=True)
+    for k in [k for k in out if k.startswith('%d:'%ss)]:
+      v=out.pop(k);a=int(k.split(':')[1]);SAVED['%d:%d'%(ss,a+AOFF)]=v
+    json.dump(SAVED,open(OUT,'w'),separators=(',',':'))
+  Q[ss-1]=full;AOFF=0;out.update(SAVED)
 for s in SUR:
   try:proc(s)
   except Exception as ex:

@@ -1,0 +1,39 @@
+name: run
+on: {push: {branches: [run]}}
+permissions: {contents: write}
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    outputs: {m: '${{ steps.m.outputs.m }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: python3 -c "import json;b=json.load(open('batch.json'));R=['1-2','3','4','5-6','7-9','10-16','17-25','26-39','40-60','61-114'];print('m='+json.dumps({'include':[{'id':x['id'],'s':x['server'],'r':r} for x in b for r in R]}))" >> $GITHUB_OUTPUT
+  al:
+    needs: setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix: ${{ fromJSON(needs.setup.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
+          pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
+          FULL='${{ matrix.s }}' QTEXT=text/quran-simple-tanzil.json timeout 19800 python3 tools/ayah.py '${{ matrix.id }}' '${{ matrix.r }}' p.json 2>&1 | tee run.log | grep -E "^(sure|HATA|INDIR|UYUS|PARCALI)" || true
+      - if: always()
+        shell: bash
+        run: |
+          D=parts/${{ matrix.id }}; F=${{ matrix.r }}
+          git config --global user.name "github-actions[bot]"; git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/o; [ -f p.json ] && cp p.json /tmp/o/$F.json; grep -E "^(sure|HATA|INDIR|UYUS|PARCALI)" run.log > /tmp/o/$F.log 2>/dev/null || true
+          for i in $(seq 1 15); do
+            rm -rf /tmp/r && git clone -q --depth 1 -b results "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/r && cd /tmp/r
+            mkdir -p $D && cp /tmp/o/* $D/ 2>/dev/null; git add -A && git commit -qm "$D $F" || exit 0
+            git push -q origin results && exit 0
+            cd /; sleep $((RANDOM % 20 + 5))
+          done
