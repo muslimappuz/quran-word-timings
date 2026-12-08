@@ -44,12 +44,16 @@ def windowed(em,stride,TW,TX,maxw=400):
 def proc(s):
   t0=time.time();n=len(Q[s-1]);files=[]
   if FULL:
-    f='w/full.mp3'
-    for k in range(3):
-      if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','900','--retry','2','-o',f,FULL+'%03d.mp3'%s]).returncode==0 and os.path.getsize(f)>5000:break
-      time.sleep(10*(k+1))
-    else:
+    f='w/full.mp3';used=None
+    # FULL birden fazla adres olabilir (a|b|c): ana kayit inmezse yedek kayitlar denenir
+    for base in FULL.split('|'):
+      for k in range(3):
+        if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','900','--retry','2','-o',f,base+'%03d.mp3'%s]).returncode==0 and os.path.getsize(f)>5000:used=base;break
+        time.sleep(10*(k+1))
+      if used:break
+    if not used:
       print('INDIRILEMEDI',s,flush=True);return
+    if used!=FULL.split('|')[0]:print('YEDEK',s,used,flush=True);out.setdefault('~u',{})[str(s)]=used
     subprocess.run(['ffmpeg','-y','-v','error','-i',f,'-ar','16000','-ac','1','w/s.wav']);offs=None
   for a in (range(1,n+1) if not FULL else []):
     f='w/%03d%03d.mp3'%(s,a)
