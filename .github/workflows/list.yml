@@ -1,0 +1,8 @@
+name: list
+on: {push: {branches: [work]}}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash t.sh
