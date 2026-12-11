@@ -1,12 +1,12 @@
-# Quran Word Timings — word-by-word timestamps for 48 reciters
+# Quran Word Timings — word-by-word timestamps for 98 reciters
 
-Word-level timestamps (start/end of every word, in milliseconds) for the **complete Quran (all 114 surahs, 6236 ayahs)** recited by **48 reciters**, ready for karaoke-style highlighting, word-by-word follow-along, memorization (hifz) apps and research.
+Word-level timestamps (start/end of every word, in milliseconds) for the **complete Quran (all 114 surahs, 6236 ayahs)** recited by **98 reciters**, ready for karaoke-style highlighting, word-by-word follow-along, memorization (hifz) apps and research.
 
-**Keywords:** Quran word timings, Quran word-by-word timestamps, Quran audio word segments, ayah word alignment, forced alignment Quran, karaoke Quran highlighting, everyayah word timings, quranicaudio, mp3quran, Maher Al-Muaiqly word timings, Sudais word timings, Mansour Al-Salemi, Saad Al-Ghamdi, Yasser Al-Dosari, Nasser Al-Qatami, Warsh.
+**Keywords:** Quran word timings, Quran word-by-word timestamps, Quran audio word segments, ayah word alignment, forced alignment Quran, karaoke Quran highlighting, everyayah word timings, quranicaudio, mp3quran, Maher Al-Muaiqly word timings, Sudais word timings, Mansour Al-Salemi, Saad Al-Ghamdi, Yasser Al-Dosari, Nasser Al-Qatami, Warsh, Idrees Abkar, Adel Al-Kalbani, Muhammad Al-Luhaidan, Abdulbari Ath-Thubaiti, Khalid Al-Jaleel, Abdullah Khayyat, Alijon Qori.
 
 - **Every word, every ayah, every surah** for each reciter listed below.
 - **Breath repeats are included.** When a reciter stops for breath and restarts a few words back, the repeated words get a second segment, so highlighting can follow the reciter back.
-- **Audio is not included.** The timings match public audio files (EveryAyah per-ayah files; for some surahs the full-surah files on QuranicAudio / mp3quran). URL patterns are in `reciters.csv`.
+- **Audio is not included.** The timings match public audio files (EveryAyah per-ayah files; full-surah files on QuranicAudio / mp3quran). For the 50 mp3quran reciters (ids ending in `_mq<number>`) every surah comes from the full-surah file and `"~s"` covers all 114 surahs. URL patterns are in `reciters.csv`.
 
 ## Quick start
 
@@ -34,7 +34,8 @@ One gzip-compressed JSON file per reciter in `data/`:
 - `start_ms` / `end_ms` are **relative to the start of the ayah** (the start of the per-ayah audio file).
 - **Word index:** split the ayah text in `text/quran-simple-tanzil.json` on spaces and **skip pause marks** (ۖ ۗ ۚ ۛ ۙ ۘ ۜ ۞ …); word 0 is the first real word. Same word order as most word-by-word Quran data.
 - Segments are in time order. **The same word index can appear twice**: the reciter paused and repeated it. To highlight: take the latest segment whose `start_ms` ≤ current time.
-- **`"~s"`** (only for surahs with no per-ayah audio on EveryAyah): that surah is played from the **full-surah file** (`surah_audio` in `reciters.csv`). `"~s"` gives each ayah's start/end inside that file. Absolute word time in the file = ayah start + `start_ms`.
+- **`"~u"`** (rare): surah → base URL of the backup recording the timings were made from, when the main server failed. Use that recording for those surahs.
+- **`"~s"`** (only for surahs played from full-surah audio): that surah is played from the **full-surah file** (`surah_audio` in `reciters.csv`). `"~s"` gives each ayah's start/end inside that file. Absolute word time in the file = ayah start + `start_ms`.
 
 See `sample/` for small readable examples.
 
@@ -91,6 +92,61 @@ See `sample/` for small readable examples.
 | Yasser Al-Dosari | murattal | `Yasser_Ad-Dussary_128kbps` | 523 | ayah-by-ayah audio |
 | Yassin Al-Jazaery | warsh | `warsh_yassin_al_jazaery_64kbps` | 592 | ayah-by-ayah audio |
 
+**mp3quran reciters (full-surah audio, all 114 surahs):**
+
+| Reciter | Style | File id | Ayahs with breath repeats | Audio used |
+|---|---|---|---|---|
+| Abdelbari Al-Toubayti | murattal | `Abdelbari_Al_Toubayti_mq49` | 145 | all surahs from full-surah audio (mp3quran) |
+| Abdul Aziz Al-Ahmad | murattal | `Abdul_Aziz_Al_Ahmad_mq55` | 187 | all surahs from full-surah audio (mp3quran) |
+| Abdulaziz Az-Zahrani | murattal | `Abdulaziz_Az_Zahrani_mq56` | 409 | all surahs from full-surah audio (mp3quran) |
+| Abdullah Al-Kandari | murattal | `Abdullah_Al_Kandari_mq202` | 420 | all surahs from full-surah audio (mp3quran) |
+| Abdullah Al-Mousa | murattal | `Abdullah_Al_Mousa_mq243` | 663 | all surahs from full-surah audio (mp3quran) |
+| Abdullah Albuajan | murattal | `Abdullah_Albuajan_mq58` | 373 | all surahs from full-surah audio (mp3quran) |
+| Abdullah Khayyat | murattal | `Abdullah_Khayyat_mq61` | 154 | all surahs from full-surah audio (mp3quran) |
+| Abdulmohsin Al-Obaikan | murattal | `Abdulmohsin_Al_Obaikan_mq69` | 140 | all surahs from full-surah audio (mp3quran) |
+| Abdulrahman Al-Majed | murattal | `Abdulrahman_Al_Majed_mq236` | 150 | all surahs from full-surah audio (mp3quran) |
+| Abdulrahman Alshahhat | murattal | `Abdulrahman_Alshahhat_mq287` | 324 | all surahs from full-surah audio (mp3quran) |
+| Abdulwadood Haneef | murattal | `Abdulwadood_Haneef_mq71` | 238 | all surahs from full-surah audio (mp3quran) |
+| Abdulwali Al-Arkani | murattal | `Abdulwali_Al_Arkani_mq72` | 275 | all surahs from full-surah audio (mp3quran) |
+| Adel Al-Khalbany | murattal | `Adel_Al_Khalbany_mq160` | 366 | all surahs from full-surah audio (mp3quran) |
+| Ahmad Al-Hawashi | murattal | `Ahmad_Al_Hawashi_mq6` | 450 | all surahs from full-surah audio (mp3quran) |
+| Ahmad Al-Nufais | murattal | `Ahmad_Al_Nufais_mq259` | 415 | all surahs from full-surah audio (mp3quran) |
+| Ahmad Saber | murattal | `Ahmad_Saber_mq8` | 200 | all surahs from full-surah audio (mp3quran) |
+| Ahmed Al-Trabulsi | murattal | `Ahmed_Al_trabulsi_mq201` | 115 | all surahs from full-surah audio (mp3quran) |
+| Alijon Qori | murattal | `Alijon_Qori_mq21196` | 877 | all surahs from full-surah audio (mp3quran) |
+| Bandar Balilah | murattal | `Bandar_Balilah_mq217` | 428 | all surahs from full-surah audio (mp3quran) |
+| Dawood Hamza | murattal | `Dawood_Hamza_mq25` | 170 | all surahs from full-surah audio (mp3quran) |
+| Emad Hafez | murattal | `Emad_Hafez_mq78` | 445 | all surahs from full-surah audio (mp3quran) |
+| Hashim Abu Dalal | murattal | `Hashim_Abu_Dalal_mq280` | 49 | all surahs from full-surah audio (mp3quran) |
+| Hatem Fareed Alwaer | murattal | `Hatem_Fareed_Alwaer_mq163` | 106 | all surahs from full-surah audio (mp3quran) |
+| Ibrahim Al-Asiri | murattal | `Ibrahim_Al_Asiri_mq3` | 318 | all surahs from full-surah audio (mp3quran) |
+| Ibrahim Aljormy | murattal | `Ibrahim_Aljormy_mq164` | 569 | all surahs from full-surah audio (mp3quran) |
+| Idrees Abkr | murattal | `Idrees_Abkr_mq12` | 359 | all surahs from full-surah audio (mp3quran) |
+| Jamaan Alosaimi | murattal | `Jamaan_Alosaimi_mq181` | 479 | all surahs from full-surah audio (mp3quran) |
+| Khalid Al-Jileel | murattal | `Khalid_Al_Jileel_mq20` | 455 | all surahs from full-surah audio (mp3quran) |
+| Khalid Almohana | murattal | `Khalid_Almohana_mq159` | 236 | all surahs from full-surah audio (mp3quran) |
+| Mahmood Al-Rifai | murattal | `Mahmood_Al_rifai_mq165` | 442 | all surahs from full-surah audio (mp3quran) |
+| Majed Al-Zamil | murattal | `Majed_Al_Zamil_mq139` | 564 | all surahs from full-surah audio (mp3quran) |
+| Moeedh Alharthi | murattal | `Moeedh_Alharthi_mq197` | 46 | all surahs from full-surah audio (mp3quran) |
+| Mohammad Rashad Alshareef | murattal | `Mohammad_Rashad_Alshareef_mq198` | 478 | all surahs from full-surah audio (mp3quran) |
+| Mohammed Al-Lohaidan | murattal | `Mohammed_Al_Lohaidan_mq107` | 292 | all surahs from full-surah audio (mp3quran) |
+| Mohammed Al-Muhasny | murattal | `Mohammed_Al_Muhasny_mq108` | 84 | all surahs from full-surah audio (mp3quran) |
+| Mustafa Al-Lahoni | murattal | `Mustafa_Al_Lahoni_mq126` | 72 | all surahs from full-surah audio (mp3quran) |
+| Mustafa Raad Al-Azawy | murattal | `Mustafa_raad_Alazawy_mq127` | 118 | all surahs from full-surah audio (mp3quran) |
+| Nasser Alosfor | murattal | `Nasser_Alosfor_mq248` | 530 | all surahs from full-surah audio (mp3quran) |
+| Neamah Al-Hassan | murattal | `Neamah_Al_Hassan_mq88` | 288 | all surahs from full-surah audio (mp3quran) |
+| Omar Al-Darweez | murattal | `Omar_Al_Darweez_mq260` | 578 | all surahs from full-surah audio (mp3quran) |
+| Raad Al-Kurdi | murattal | `Raad_Al_Kurdi_mq221` | 173 | all surahs from full-surah audio (mp3quran) |
+| Rami Aldeais | murattal | `Rami_Aldeais_mq230` | 362 | all surahs from full-surah audio (mp3quran) |
+| Salah Alhashim | murattal | `Salah_Alhashim_mq44` | 376 | all surahs from full-surah audio (mp3quran) |
+| Saleh Al-Habdan | murattal | `Saleh_Al_Habdan_mq42` | 411 | all surahs from full-surah audio (mp3quran) |
+| Tawfeeq As-Sayegh | murattal | `Tawfeeq_As_Sayegh_mq17` | 139 | all surahs from full-surah audio (mp3quran) |
+| Wadeea Al-Yamani | murattal | `Wadeea_Al_Yamani_mq219` | 265 | all surahs from full-surah audio (mp3quran) |
+| Yahya Hawwa | murattal | `Yahya_Hawwa_mq96` | 419 | all surahs from full-surah audio (mp3quran) |
+| Yasser Al-Qurashi | murattal | `Yasser_Al_Qurashi_mq93` | 155 | all surahs from full-surah audio (mp3quran) |
+| Yousef Alshoaey | murattal | `Yousef_Alshoaey_mq97` | 343 | all surahs from full-surah audio (mp3quran) |
+| Zaki Daghistani | murattal | `Zaki_Daghistani_mq33` | 306 | all surahs from full-surah audio (mp3quran) |
+
 `reciters.csv` / `reciters.json` list the audio URL patterns for each reciter (`{SSS}` = 3-digit surah, `{AAA}` = 3-digit ayah). Many EveryAyah folders also have a faster mirror at `mirrors.quranicaudio.com/everyayah/`.
 
 ## How they were made
@@ -120,10 +176,10 @@ Agreement is highest for steady murattal recitations (Shuraym 91 % within 0.2 s)
 ---
 
 ### Türkçe
-Bu depo, 48 kari için Kur'an'ın tamamında (114 sure) **kelime kelime zamanları** içerir: her kelimenin başlangıç ve bitişi (milisaniye). Kari nefes alıp geriden tekrar okursa tekrar edilen kelimelerin ikinci zamanı da vardır. Karaoke tarzı takip ve ezber uygulamaları için. Biçim yukarıda; lisans CC BY 4.0 (kaynak belirterek serbest).
+Bu depo, 98 kari için Kur'an'ın tamamında (114 sure) **kelime kelime zamanları** içerir: her kelimenin başlangıç ve bitişi (milisaniye). Kari nefes alıp geriden tekrar okursa tekrar edilen kelimelerin ikinci zamanı da vardır. Karaoke tarzı takip ve ezber uygulamaları için. Biçim yukarıda; lisans CC BY 4.0 (kaynak belirterek serbest).
 
 ### Oʻzbekcha
-Bu omborda 48 qori uchun butun Qurʼon (114 sura) boʻyicha **soʻzma-soʻz vaqtlar** bor: har bir soʻzning boshlanishi va tugashi (millisekund). Qori nafas olib orqaroqdan qayta oʻqisa, takrorlangan soʻzlarning ikkinchi vaqti ham bor. Litsenziya CC BY 4.0.
+Bu omborda 98 qori uchun butun Qurʼon (114 sura) boʻyicha **soʻzma-soʻz vaqtlar** bor: har bir soʻzning boshlanishi va tugashi (millisekund). Qori nafas olib orqaroqdan qayta oʻqisa, takrorlangan soʻzlarning ikkinchi vaqti ham bor. Litsenziya CC BY 4.0.
 
 ### العربية
-يحتوي هذا المستودع على **توقيتات كلمة بكلمة** للقرآن الكريم كاملاً (114 سورة) لـ 48 قارئًا: بداية ونهاية كل كلمة بالمللي ثانية، مع إعادة الكلمات عند توقف القارئ للنفس. مناسب لتظليل الكلمات أثناء التلاوة وتطبيقات الحفظ. الترخيص: CC BY 4.0.
+يحتوي هذا المستودع على **توقيتات كلمة بكلمة** للقرآن الكريم كاملاً (114 سورة) لـ 98 قارئًا: بداية ونهاية كل كلمة بالمللي ثانية، مع إعادة الكلمات عند توقف القارئ للنفس. مناسب لتظليل الكلمات أثناء التلاوة وتطبيقات الحفظ. الترخيص: CC BY 4.0.

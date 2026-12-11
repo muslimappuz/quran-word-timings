@@ -10,7 +10,9 @@
   "surahs_from_surah_audio": "2 4 11 17 18 20 21 22 24 30 31 36 38 39 40 41 42 44 45 46 52 53 55 57 58 73 74 75 79 101 107",
   "ayahs": 6236,
   "ayahs_with_repeats": 696,
-  "file": "data/warsh_Abdul_Basit_128kbps.json.gz"
+  "file": "data/warsh_Abdul_Basit_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Abdul_Basit_Murattal_192kbps",
@@ -23,7 +25,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 507,
-  "file": "data/Abdul_Basit_Murattal_192kbps.json.gz"
+  "file": "data/Abdul_Basit_Murattal_192kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Abdul_Basit_Mujawwad_128kbps",
@@ -36,7 +40,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 167,
-  "file": "data/Abdul_Basit_Mujawwad_128kbps.json.gz"
+  "file": "data/Abdul_Basit_Mujawwad_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Abdullaah_3awwaad_Al-Juhaynee_128kbps",
@@ -49,7 +55,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 39,
-  "file": "data/Abdullaah_3awwaad_Al-Juhaynee_128kbps.json.gz"
+  "file": "data/Abdullaah_3awwaad_Al-Juhaynee_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Abdullah_Matroud_128kbps",
@@ -62,7 +70,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 49,
-  "file": "data/Abdullah_Matroud_128kbps.json.gz"
+  "file": "data/Abdullah_Matroud_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Abdullah_Basfar_192kbps",
@@ -75,7 +85,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 457,
-  "file": "data/Abdullah_Basfar_192kbps.json.gz"
+  "file": "data/Abdullah_Basfar_192kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Abdurrahmaan_As-Sudais_192kbps",
@@ -88,7 +100,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 216,
-  "file": "data/Abdurrahmaan_As-Sudais_192kbps.json.gz"
+  "file": "data/Abdurrahmaan_As-Sudais_192kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Abu_Bakr_Ash-Shaatree_128kbps",
@@ -101,7 +115,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 602,
-  "file": "data/Abu_Bakr_Ash-Shaatree_128kbps.json.gz"
+  "file": "data/Abu_Bakr_Ash-Shaatree_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net",
@@ -114,7 +130,9 @@
   "surahs_from_surah_audio": "9",
   "ayahs": 6236,
   "ayahs_with_repeats": 120,
-  "file": "data/Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net.json.gz"
+  "file": "data/Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Ahmed_Neana_128kbps",
@@ -127,7 +145,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 468,
-  "file": "data/Ahmed_Neana_128kbps.json.gz"
+  "file": "data/Ahmed_Neana_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Akram_AlAlaqimy_128kbps",
@@ -140,7 +160,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 842,
-  "file": "data/Akram_AlAlaqimy_128kbps.json.gz"
+  "file": "data/Akram_AlAlaqimy_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Husary_Muallim_128kbps",
@@ -153,7 +175,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 1977,
-  "file": "data/Husary_Muallim_128kbps.json.gz"
+  "file": "data/Husary_Muallim_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Hudhaify_128kbps",
@@ -166,7 +190,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 607,
-  "file": "data/Hudhaify_128kbps.json.gz"
+  "file": "data/Hudhaify_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Ali_Hajjaj_AlSuesy_128kbps",
@@ -179,7 +205,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 420,
-  "file": "data/Ali_Hajjaj_AlSuesy_128kbps.json.gz"
+  "file": "data/Ali_Hajjaj_AlSuesy_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Ali_Jaber_64kbps",
@@ -192,7 +220,9 @@
   "surahs_from_surah_audio": "19",
   "ayahs": 6236,
   "ayahs_with_repeats": 137,
-  "file": "data/Ali_Jaber_64kbps.json.gz"
+  "file": "data/Ali_Jaber_64kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "aziz_alili_128kbps",
@@ -205,7 +235,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 288,
-  "file": "data/aziz_alili_128kbps.json.gz"
+  "file": "data/aziz_alili_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Fares_Abbad_64kbps",
@@ -218,7 +250,9 @@
   "surahs_from_surah_audio": "98",
   "ayahs": 6236,
   "ayahs_with_repeats": 22,
-  "file": "data/Fares_Abbad_64kbps.json.gz"
+  "file": "data/Fares_Abbad_64kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Hani_Rifai_192kbps",
@@ -231,7 +265,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 175,
-  "file": "data/Hani_Rifai_192kbps.json.gz"
+  "file": "data/Hani_Rifai_192kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Ibrahim_Akhdar_32kbps",
@@ -244,7 +280,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 436,
-  "file": "data/Ibrahim_Akhdar_32kbps.json.gz"
+  "file": "data/Ibrahim_Akhdar_32kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "warsh_ibrahim_aldosary_128kbps",
@@ -257,7 +295,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 355,
-  "file": "data/warsh_ibrahim_aldosary_128kbps.json.gz"
+  "file": "data/warsh_ibrahim_aldosary_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Karim_Mansoori_40kbps",
@@ -270,7 +310,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 190,
-  "file": "data/Karim_Mansoori_40kbps.json.gz"
+  "file": "data/Karim_Mansoori_40kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
@@ -283,7 +325,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 319,
-  "file": "data/Khaalid_Abdullaah_al-Qahtaanee_192kbps.json.gz"
+  "file": "data/Khaalid_Abdullaah_al-Qahtaanee_192kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "khalefa_al_tunaiji_64kbps",
@@ -296,7 +340,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 183,
-  "file": "data/khalefa_al_tunaiji_64kbps.json.gz"
+  "file": "data/khalefa_al_tunaiji_64kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "MaherAlMuaiqly128kbps",
@@ -309,7 +355,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 658,
-  "file": "data/MaherAlMuaiqly128kbps.json.gz"
+  "file": "data/MaherAlMuaiqly128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "mahmoud_ali_al_banna_32kbps",
@@ -322,7 +370,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 609,
-  "file": "data/mahmoud_ali_al_banna_32kbps.json.gz"
+  "file": "data/mahmoud_ali_al_banna_32kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Husary_128kbps_Mujawwad",
@@ -335,7 +385,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 658,
-  "file": "data/Husary_128kbps_Mujawwad.json.gz"
+  "file": "data/Husary_128kbps_Mujawwad.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Husary_128kbps",
@@ -348,7 +400,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 168,
-  "file": "data/Husary_128kbps.json.gz"
+  "file": "data/Husary_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Mansour_Al-Salemi",
@@ -361,7 +415,9 @@
   "surahs_from_surah_audio": "all",
   "ayahs": 6236,
   "ayahs_with_repeats": 415,
-  "file": "data/Mansour_Al-Salemi.json.gz"
+  "file": "data/Mansour_Al-Salemi.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Alafasy_128kbps",
@@ -374,7 +430,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 275,
-  "file": "data/Alafasy_128kbps.json.gz"
+  "file": "data/Alafasy_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Minshawy_Murattal_128kbps",
@@ -387,7 +445,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 443,
-  "file": "data/Minshawy_Murattal_128kbps.json.gz"
+  "file": "data/Minshawy_Murattal_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Minshawy_Mujawwad_192kbps",
@@ -400,7 +460,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 171,
-  "file": "data/Minshawy_Mujawwad_192kbps.json.gz"
+  "file": "data/Minshawy_Mujawwad_192kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Mohammad_al_Tablaway_128kbps",
@@ -413,7 +475,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 208,
-  "file": "data/Mohammad_al_Tablaway_128kbps.json.gz"
+  "file": "data/Mohammad_al_Tablaway_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Muhammad_AbdulKareem_128kbps",
@@ -426,7 +490,9 @@
   "surahs_from_surah_audio": "2 26 30",
   "ayahs": 6236,
   "ayahs_with_repeats": 334,
-  "file": "data/Muhammad_AbdulKareem_128kbps.json.gz"
+  "file": "data/Muhammad_AbdulKareem_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Muhammad_Ayyoub_128kbps",
@@ -439,7 +505,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 556,
-  "file": "data/Muhammad_Ayyoub_128kbps.json.gz"
+  "file": "data/Muhammad_Ayyoub_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Muhammad_Jibreel_128kbps",
@@ -452,7 +520,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 368,
-  "file": "data/Muhammad_Jibreel_128kbps.json.gz"
+  "file": "data/Muhammad_Jibreel_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Muhsin_Al_Qasim_192kbps",
@@ -465,7 +535,9 @@
   "surahs_from_surah_audio": "15",
   "ayahs": 6236,
   "ayahs_with_repeats": 9,
-  "file": "data/Muhsin_Al_Qasim_192kbps.json.gz"
+  "file": "data/Muhsin_Al_Qasim_192kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Mustafa_Ismail_48kbps",
@@ -478,7 +550,9 @@
   "surahs_from_surah_audio": "3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 74 78",
   "ayahs": 6236,
   "ayahs_with_repeats": 201,
-  "file": "data/Mustafa_Ismail_48kbps.json.gz"
+  "file": "data/Mustafa_Ismail_48kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Nabil_Rifa3i_48kbps",
@@ -491,7 +565,9 @@
   "surahs_from_surah_audio": "27 41 72 74 102",
   "ayahs": 6236,
   "ayahs_with_repeats": 258,
-  "file": "data/Nabil_Rifa3i_48kbps.json.gz"
+  "file": "data/Nabil_Rifa3i_48kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Nasser_Alqatami_128kbps",
@@ -504,7 +580,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 858,
-  "file": "data/Nasser_Alqatami_128kbps.json.gz"
+  "file": "data/Nasser_Alqatami_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Ghamadi_40kbps",
@@ -517,7 +595,9 @@
   "surahs_from_surah_audio": "3",
   "ayahs": 6236,
   "ayahs_with_repeats": 667,
-  "file": "data/Ghamadi_40kbps.json.gz"
+  "file": "data/Ghamadi_40kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Sahl_Yassin_128kbps",
@@ -530,7 +610,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 606,
-  "file": "data/Sahl_Yassin_128kbps.json.gz"
+  "file": "data/Sahl_Yassin_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Salah_Al_Budair_128kbps",
@@ -543,7 +625,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 303,
-  "file": "data/Salah_Al_Budair_128kbps.json.gz"
+  "file": "data/Salah_Al_Budair_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Salaah_AbdulRahman_Bukhatir_128kbps",
@@ -556,7 +640,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 436,
-  "file": "data/Salaah_AbdulRahman_Bukhatir_128kbps.json.gz"
+  "file": "data/Salaah_AbdulRahman_Bukhatir_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Saood_ash-Shuraym_128kbps",
@@ -569,7 +655,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 240,
-  "file": "data/Saood_ash-Shuraym_128kbps.json.gz"
+  "file": "data/Saood_ash-Shuraym_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Parhizgar_48kbps",
@@ -582,7 +670,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 196,
-  "file": "data/Parhizgar_48kbps.json.gz"
+  "file": "data/Parhizgar_48kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Yaser_Salamah_128kbps",
@@ -595,7 +685,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 442,
-  "file": "data/Yaser_Salamah_128kbps.json.gz"
+  "file": "data/Yaser_Salamah_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "Yasser_Ad-Dussary_128kbps",
@@ -608,7 +700,9 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 523,
-  "file": "data/Yasser_Ad-Dussary_128kbps.json.gz"
+  "file": "data/Yasser_Ad-Dussary_128kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
  },
  {
   "id": "warsh_yassin_al_jazaery_64kbps",
@@ -621,6 +715,758 @@
   "surahs_from_surah_audio": "",
   "ayahs": 6236,
   "ayahs_with_repeats": 592,
-  "file": "data/warsh_yassin_al_jazaery_64kbps.json.gz"
+  "file": "data/warsh_yassin_al_jazaery_64kbps.json.gz",
+  "mp3quran_id": "",
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Mohammed_Al_Lohaidan_mq107",
+  "name": "Mohammed Al-Lohaidan",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 292,
+  "file": "data/Mohammed_Al_Lohaidan_mq107.json.gz",
+  "mp3quran_id": 107,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/muhammad_alhaidan/{SSS}.mp3"
+ },
+ {
+  "id": "Mohammed_Al_Muhasny_mq108",
+  "name": "Mohammed Al-Muhasny",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/muhammad-muhaisni/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 84,
+  "file": "data/Mohammed_Al_Muhasny_mq108.json.gz",
+  "mp3quran_id": 108,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Idrees_Abkr_mq12",
+  "name": "Idrees Abkr",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 359,
+  "file": "data/Idrees_Abkr_mq12.json.gz",
+  "mp3quran_id": 12,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/idrees_abkar/{SSS}.mp3"
+ },
+ {
+  "id": "Mustafa_Al_Lahoni_mq126",
+  "name": "Mustafa Al-Lahoni",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/mustafa-lahouni/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 72,
+  "file": "data/Mustafa_Al_Lahoni_mq126.json.gz",
+  "mp3quran_id": 126,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Majed_Al_Zamil_mq139",
+  "name": "Majed Al-Zamil",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/majed-zamil/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 564,
+  "file": "data/Majed_Al_Zamil_mq139.json.gz",
+  "mp3quran_id": 139,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Khalid_Almohana_mq159",
+  "name": "Khalid Almohana",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/khalid-mohanna/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 236,
+  "file": "data/Khalid_Almohana_mq159.json.gz",
+  "mp3quran_id": 159,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Adel_Al_Khalbany_mq160",
+  "name": "Adel Al-Khalbany",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/adel-kalbani/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 366,
+  "file": "data/Adel_Al_Khalbany_mq160.json.gz",
+  "mp3quran_id": 160,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/adel_kalbani_1437/{SSS}.mp3 https://download.quranicaudio.com/quran/adel_kalbani/{SSS}.mp3"
+ },
+ {
+  "id": "Hatem_Fareed_Alwaer_mq163",
+  "name": "Hatem Fareed Alwaer",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/hatem-waer/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 106,
+  "file": "data/Hatem_Fareed_Alwaer_mq163.json.gz",
+  "mp3quran_id": 163,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Jamaan_Alosaimi_mq181",
+  "name": "Jamaan Alosaimi",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/jamaan-osaimi/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 479,
+  "file": "data/Jamaan_Alosaimi_mq181.json.gz",
+  "mp3quran_id": 181,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Khalid_Al_Jileel_mq20",
+  "name": "Khalid Al-Jileel",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 455,
+  "file": "data/Khalid_Al_Jileel_mq20.json.gz",
+  "mp3quran_id": 20,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Ahmed_Al_trabulsi_mq201",
+  "name": "Ahmed Al-Trabulsi",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/ahmad-tarabulsi/r2/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 115,
+  "file": "data/Ahmed_Al_trabulsi_mq201.json.gz",
+  "mp3quran_id": 201,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Abdullah_Al_Kandari_mq202",
+  "name": "Abdullah Al-Kandari",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdullah-kandari/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 420,
+  "file": "data/Abdullah_Al_Kandari_mq202.json.gz",
+  "mp3quran_id": 202,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Alijon_Qori_mq21196",
+  "name": "Alijon Qori",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/alijon-hamdan/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 877,
+  "file": "data/Alijon_Qori_mq21196.json.gz",
+  "mp3quran_id": 21196,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/alijon_qari/mp3/{SSS}.mp3"
+ },
+ {
+  "id": "Bandar_Balilah_mq217",
+  "name": "Bandar Balilah",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/bandar-baleela/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 428,
+  "file": "data/Bandar_Balilah_mq217.json.gz",
+  "mp3quran_id": 217,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/bandar_baleela/complete/{SSS}.mp3 https://download.quranicaudio.com/quran/bandar_baleela/{SSS}.mp3"
+ },
+ {
+  "id": "Wadeea_Al_Yamani_mq219",
+  "name": "Wadeea Al-Yamani",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 265,
+  "file": "data/Wadeea_Al_Yamani_mq219.json.gz",
+  "mp3quran_id": 219,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/wadee_hammadi_al-yamani/{SSS}.mp3"
+ },
+ {
+  "id": "Raad_Al_Kurdi_mq221",
+  "name": "Raad Al-Kurdi",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 173,
+  "file": "data/Raad_Al_Kurdi_mq221.json.gz",
+  "mp3quran_id": 221,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/raad_mohammad_al_kurdi/mp3/{SSS}.mp3"
+ },
+ {
+  "id": "Rami_Aldeais_mq230",
+  "name": "Rami Aldeais",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/rami-duais/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 362,
+  "file": "data/Rami_Aldeais_mq230.json.gz",
+  "mp3quran_id": 230,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Abdulrahman_Al_Majed_mq236",
+  "name": "Abdulrahman Al-Majed",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdulrahman-majed/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 150,
+  "file": "data/Abdulrahman_Al_Majed_mq236.json.gz",
+  "mp3quran_id": 236,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Nasser_Alosfor_mq248",
+  "name": "Nasser Alosfor",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/nasser-asfour/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 530,
+  "file": "data/Nasser_Alosfor_mq248.json.gz",
+  "mp3quran_id": 248,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Ahmad_Al_Nufais_mq259",
+  "name": "Ahmad Al-Nufais",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/ahmad-nufais/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 415,
+  "file": "data/Ahmad_Al_Nufais_mq259.json.gz",
+  "mp3quran_id": 259,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Omar_Al_Darweez_mq260",
+  "name": "Omar Al-Darweez",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/omar-duraiwiz/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 578,
+  "file": "data/Omar_Al_Darweez_mq260.json.gz",
+  "mp3quran_id": 260,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Hashim_Abu_Dalal_mq280",
+  "name": "Hashim Abu Dalal",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/hashim-abudalal/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 49,
+  "file": "data/Hashim_Abu_Dalal_mq280.json.gz",
+  "mp3quran_id": 280,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Zaki_Daghistani_mq33",
+  "name": "Zaki Daghistani",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/zaki-daghistani/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 306,
+  "file": "data/Zaki_Daghistani_mq33.json.gz",
+  "mp3quran_id": 33,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Saleh_Al_Habdan_mq42",
+  "name": "Saleh Al-Habdan",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/saleh-habdan/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 411,
+  "file": "data/Saleh_Al_Habdan_mq42.json.gz",
+  "mp3quran_id": 42,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Abdelbari_Al_Toubayti_mq49",
+  "name": "Abdelbari Al-Toubayti",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdulbari-thubaiti/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 145,
+  "file": "data/Abdelbari_Al_Toubayti_mq49.json.gz",
+  "mp3quran_id": 49,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Abdulaziz_Az_Zahrani_mq56",
+  "name": "Abdulaziz Az-Zahrani",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdulaziz-zahrani/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 409,
+  "file": "data/Abdulaziz_Az_Zahrani_mq56.json.gz",
+  "mp3quran_id": 56,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/abdulaziz_bin_saleh_alzahrani/{SSS}.mp3"
+ },
+ {
+  "id": "Abdullah_Khayyat_mq61",
+  "name": "Abdullah Khayyat",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdullah-khayyat/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 154,
+  "file": "data/Abdullah_Khayyat_mq61.json.gz",
+  "mp3quran_id": 61,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/khayat/{SSS}.mp3"
+ },
+ {
+  "id": "Abdulmohsin_Al_Obaikan_mq69",
+  "name": "Abdulmohsin Al-Obaikan",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdulmohsen-obaikan/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 140,
+  "file": "data/Abdulmohsin_Al_Obaikan_mq69.json.gz",
+  "mp3quran_id": 69,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Abdulwadood_Haneef_mq71",
+  "name": "Abdulwadood Haneef",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdulwadood-haneef/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 238,
+  "file": "data/Abdulwadood_Haneef_mq71.json.gz",
+  "mp3quran_id": 71,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/abdul_wadood_haneef_rare/{SSS}.mp3 https://download.quranicaudio.com/quran/abdulwadood_haneef/{SSS}.mp3"
+ },
+ {
+  "id": "Abdulwali_Al_Arkani_mq72",
+  "name": "Abdulwali Al-Arkani",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdulwali-arkani/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 275,
+  "file": "data/Abdulwali_Al_Arkani_mq72.json.gz",
+  "mp3quran_id": 72,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Emad_Hafez_mq78",
+  "name": "Emad Hafez",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/imad-hafez/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 445,
+  "file": "data/Emad_Hafez_mq78.json.gz",
+  "mp3quran_id": 78,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/imad_zuhair_hafez/{SSS}.mp3"
+ },
+ {
+  "id": "Yasser_Al_Qurashi_mq93",
+  "name": "Yasser Al-Qurashi",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/yasser-qurashi/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 155,
+  "file": "data/Yasser_Al_Qurashi_mq93.json.gz",
+  "mp3quran_id": 93,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Yousef_Alshoaey_mq97",
+  "name": "Yousef Alshoaey",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/yousef-shoaey/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 343,
+  "file": "data/Yousef_Alshoaey_mq97.json.gz",
+  "mp3quran_id": 97,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Abdullah_Al_Mousa_mq243",
+  "name": "Abdullah Al-Mousa",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdullah-mousa/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 663,
+  "file": "data/Abdullah_Al_Mousa_mq243.json.gz",
+  "mp3quran_id": 243,
+  "surah_audio_backup": "https://cdn.mp3quran.net/audio/abdullah-mousa/r2/{SSS}.mp3"
+ },
+ {
+  "id": "Mahmood_Al_rifai_mq165",
+  "name": "Mahmood Al-Rifai",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/mahmoud-rifai/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 442,
+  "file": "data/Mahmood_Al_rifai_mq165.json.gz",
+  "mp3quran_id": 165,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Ibrahim_Aljormy_mq164",
+  "name": "Ibrahim Aljormy",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/ibrahim-jormy/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 569,
+  "file": "data/Ibrahim_Aljormy_mq164.json.gz",
+  "mp3quran_id": 164,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Mohammad_Rashad_Alshareef_mq198",
+  "name": "Mohammad Rashad Alshareef",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/muhammad-shareef/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 478,
+  "file": "data/Mohammad_Rashad_Alshareef_mq198.json.gz",
+  "mp3quran_id": 198,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Moeedh_Alharthi_mq197",
+  "name": "Moeedh Alharthi",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/moeedh-harthi/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 46,
+  "file": "data/Moeedh_Alharthi_mq197.json.gz",
+  "mp3quran_id": 197,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Yahya_Hawwa_mq96",
+  "name": "Yahya Hawwa",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/yahya-hawwa/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 419,
+  "file": "data/Yahya_Hawwa_mq96.json.gz",
+  "mp3quran_id": 96,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Tawfeeq_As_Sayegh_mq17",
+  "name": "Tawfeeq As-Sayegh",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/tawfeeq-sayegh/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 139,
+  "file": "data/Tawfeeq_As_Sayegh_mq17.json.gz",
+  "mp3quran_id": 17,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Abdul_Aziz_Al_Ahmad_mq55",
+  "name": "Abdul Aziz Al-Ahmad",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdulaziz-ahmad/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 187,
+  "file": "data/Abdul_Aziz_Al_Ahmad_mq55.json.gz",
+  "mp3quran_id": 55,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/abdulazeez_al-ahmad/{SSS}.mp3"
+ },
+ {
+  "id": "Abdullah_Albuajan_mq58",
+  "name": "Abdullah Albuajan",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdullah-buaijan/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 373,
+  "file": "data/Abdullah_Albuajan_mq58.json.gz",
+  "mp3quran_id": 58,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Ahmad_Al_Hawashi_mq6",
+  "name": "Ahmad Al-Hawashi",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/ahmad-hawashi/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 450,
+  "file": "data/Ahmad_Al_Hawashi_mq6.json.gz",
+  "mp3quran_id": 6,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Ibrahim_Al_Asiri_mq3",
+  "name": "Ibrahim Al-Asiri",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/ibrahim-asiri/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 318,
+  "file": "data/Ibrahim_Al_Asiri_mq3.json.gz",
+  "mp3quran_id": 3,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Dawood_Hamza_mq25",
+  "name": "Dawood Hamza",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/dawood-hamza/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 170,
+  "file": "data/Dawood_Hamza_mq25.json.gz",
+  "mp3quran_id": 25,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Mustafa_raad_Alazawy_mq127",
+  "name": "Mustafa Raad Al-Azawy",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/mustafa-azzawi/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 118,
+  "file": "data/Mustafa_raad_Alazawy_mq127.json.gz",
+  "mp3quran_id": 127,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/mustafa_al3azzawi/{SSS}.mp3"
+ },
+ {
+  "id": "Salah_Alhashim_mq44",
+  "name": "Salah Alhashim",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/salah-hashim/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 376,
+  "file": "data/Salah_Alhashim_mq44.json.gz",
+  "mp3quran_id": 44,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/salah_alhashim/{SSS}.mp3"
+ },
+ {
+  "id": "Ahmad_Saber_mq8",
+  "name": "Ahmad Saber",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/ahmad-saber/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 200,
+  "file": "data/Ahmad_Saber_mq8.json.gz",
+  "mp3quran_id": 8,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Neamah_Al_Hassan_mq88",
+  "name": "Neamah Al-Hassan",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/neama-hassan/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 288,
+  "file": "data/Neamah_Al_Hassan_mq88.json.gz",
+  "mp3quran_id": 88,
+  "surah_audio_backup": ""
+ },
+ {
+  "id": "Abdulrahman_Alshahhat_mq287",
+  "name": "Abdulrahman Alshahhat",
+  "style": "murattal",
+  "everyayah_folder": "",
+  "ayah_audio": "",
+  "ayah_audio_mirror": "",
+  "surah_audio": "https://cdn.mp3quran.net/audio/abdulrahman-shahat/r1/{SSS}.mp3",
+  "surahs_from_surah_audio": "1-114",
+  "ayahs": 6236,
+  "ayahs_with_repeats": 324,
+  "file": "data/Abdulrahman_Alshahhat_mq287.json.gz",
+  "mp3quran_id": 287,
+  "surah_audio_backup": "https://download.quranicaudio.com/quran/abdulrahman_al_shahat/{SSS}.mp3"
  }
 ]
